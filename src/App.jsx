@@ -9,6 +9,7 @@ const Dashboard = lazy(() => import('./pages/Dashboard'))
 const PrescriptionVerification = lazy(() => import('./pages/PrescriptionVerification'))
 const EnvioR = lazy(() => import('./pages/EnvioR'))
 const ExamesPendentes = lazy(() => import('./pages/ExamesPendentes'))
+const Medicos = lazy(() => import('./pages/MedicosRegistrados'))
 
 export default function App() {
   return (
@@ -25,6 +26,8 @@ export default function App() {
             <Route element={<ProtectedRoute />}>
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/exames-pendentes" element={<ExamesPendentes />} />
+              <Route path="/medicos" element={<Medicos />} />
+
             </Route>
 
             <Route path="*" element={<h1>404 - Página não encontrada</h1>} />

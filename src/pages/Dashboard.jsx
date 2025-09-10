@@ -27,10 +27,10 @@ export default function Dashboard() {
   // Simular fetch de dados
   useEffect(() => {
     // Valores fictícios
-    setExamesPendentes(12)
-    setPrescricoesRecebidas(8)
-    setExamesHoje(25)
-    setPacientesUnicos(87)
+    setExamesPendentes(15)
+    setPrescricoesRecebidas(10)
+    setExamesHoje(7)
+    setPacientesUnicos(15)
     // Atualizar relógio em tempo real
     const interval = setInterval(() => setHoraAtual(new Date()), 1000)
     return () => clearInterval(interval)
@@ -100,7 +100,7 @@ else saudacao = 'Boa noite';
               to="/medicos"
               className="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-white/10 transition"
             >
-              <Stethoscope className="h-5 w-5" /> Médicos
+              <Stethoscope className="h-5 w-5" /> Médicos Registrados
             </Link>
           </nav>
         </div>
